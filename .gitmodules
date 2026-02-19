@@ -1,0 +1,3 @@
+[submodule "NotNameBot"]
+	path = NotNameBot
+	url = git@github.com:YoungKippur/NotNameBot.git
